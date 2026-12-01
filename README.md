@@ -9,3 +9,5 @@ One line (178 characters) pitching the Solana network itself to someone who has 
 The line:
 
 > Solana is the internet's fast lane for money and apps: send cash worldwide in seconds for pennies, collect digital art, or build something of your own — no bank account required.
+
+Run it with `MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py`; it writes exactly that one line (178 characters, no trailing newline) to `$MAKEFUN_OUTPUT_DIR/entry.txt`. The bounty caps entries at 200 characters, and the `assert` in `main.py` enforces the limit before anything is written. The pitch is about the network itself — speed, cost, and what anyone can do on it — not about any coin, price, or return.
